@@ -783,11 +783,25 @@ figcaption {
 @media (max-width: 1200px) {
   .nav-toggle { display: inline-flex; }
 
+  /* backdrop-filter があると子の position:fixed がヘッダー高さに閉じ込められる */
+  body.nav-open .nav {
+    backdrop-filter: none;
+  }
+
+  body.nav-open .logo,
+  body.nav-open .nav-toggle {
+    position: relative;
+    z-index: 41;
+  }
+
   #menu {
     display: none;
     position: fixed;
     inset: 0;
-    z-index: 3;
+    z-index: 40;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
     background: #050505;
     flex-direction: column;
     align-items: flex-start;
