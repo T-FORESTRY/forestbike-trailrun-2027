@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thumbs.html
+
+Sitemap: https://ikomaru-trailrun.netlify.app/sitemap.xml
